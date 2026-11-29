@@ -1,10 +1,13 @@
-# My-First-project
-Hello! I am learning Github and Ai.
+# My First Project
+
+Hello! I am learning GitHub and AI.
+
 ## About Me
-I am a beginner and learning how to create websites and software
+I am a beginner and learning how to create websites and software.
+
 ## My Goals
-- Learning Github
+- Learn GitHub
 - Learn AI tools
 - Create websites
 - Build software projects
-hi
+- Learn programming
