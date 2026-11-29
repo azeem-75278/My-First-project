@@ -1,0 +1,5 @@
+My First GitHub Project
+
+I am learning GitHub step by step.
+I can create files, edit files, rename files and delete files.
+My goal is to learn AI and build projects.
