@@ -17,6 +17,6 @@ I am a beginner and learning how to create websites and software.
 
 **My dream is to become software developer**
 ```python
-print("I am learning programing")
+print("I am learning programming")
 ```
 
